@@ -27,7 +27,7 @@ namespace Services
             }
 
             // Check if stock already exists
-            Stock existingStock = FindStockByName(name);
+            Stock? existingStock = FindStockByName(name);
             if (existingStock != null)
             {
                 existingStock.SharesCount += SharesCount;    // add new shares
@@ -43,7 +43,7 @@ namespace Services
         }
 
         // Find stock by name
-        public Stock FindStockByName(string name)
+        public Stock? FindStockByName(string name)
         {
             foreach (Stock st in StocksList)
             {
