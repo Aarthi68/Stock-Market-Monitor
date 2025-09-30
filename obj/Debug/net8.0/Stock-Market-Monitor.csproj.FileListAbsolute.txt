@@ -1,0 +1,5 @@
+/workspaces/Stock-Market-Monitor/obj/Debug/net8.0/Stock-Market-Monitor.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/Stock-Market-Monitor/obj/Debug/net8.0/Stock-Market-Monitor.AssemblyInfoInputs.cache
+/workspaces/Stock-Market-Monitor/obj/Debug/net8.0/Stock-Market-Monitor.AssemblyInfo.cs
+/workspaces/Stock-Market-Monitor/obj/Debug/net8.0/Stock-Market-Monitor.csproj.CoreCompileInputs.cache
+/workspaces/Stock-Market-Monitor/obj/Debug/net8.0/Stock-Market-Monitor.sourcelink.json
