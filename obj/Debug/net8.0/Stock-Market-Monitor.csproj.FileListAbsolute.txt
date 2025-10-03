@@ -3,3 +3,13 @@
 /workspaces/Stock-Market-Monitor/obj/Debug/net8.0/Stock-Market-Monitor.AssemblyInfo.cs
 /workspaces/Stock-Market-Monitor/obj/Debug/net8.0/Stock-Market-Monitor.csproj.CoreCompileInputs.cache
 /workspaces/Stock-Market-Monitor/obj/Debug/net8.0/Stock-Market-Monitor.sourcelink.json
+/workspaces/Stock-Market-Monitor/bin/Debug/net8.0/Stock-Market-Monitor
+/workspaces/Stock-Market-Monitor/bin/Debug/net8.0/Stock-Market-Monitor.deps.json
+/workspaces/Stock-Market-Monitor/bin/Debug/net8.0/Stock-Market-Monitor.runtimeconfig.json
+/workspaces/Stock-Market-Monitor/bin/Debug/net8.0/Stock-Market-Monitor.dll
+/workspaces/Stock-Market-Monitor/bin/Debug/net8.0/Stock-Market-Monitor.pdb
+/workspaces/Stock-Market-Monitor/obj/Debug/net8.0/Stock-Market-Monitor.dll
+/workspaces/Stock-Market-Monitor/obj/Debug/net8.0/refint/Stock-Market-Monitor.dll
+/workspaces/Stock-Market-Monitor/obj/Debug/net8.0/Stock-Market-Monitor.pdb
+/workspaces/Stock-Market-Monitor/obj/Debug/net8.0/Stock-Market-Monitor.genruntimeconfig.cache
+/workspaces/Stock-Market-Monitor/obj/Debug/net8.0/ref/Stock-Market-Monitor.dll

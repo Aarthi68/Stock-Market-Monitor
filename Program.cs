@@ -6,34 +6,32 @@ class Program
     {
         while (true)
         {
-            Console.WriteLine("Select Operation: 1-Add Stock, 2-Display Current Prices, 3-Buy Shares, 4-Sell Shares, 5-Portfolio");
-            int ch = Convert.ToInt32(Console.ReadLine());
-            switch (ch)
+            Console.WriteLine("\nSelect an operation:");
+            Console.WriteLine("1 - View Stock Market");       
+            Console.WriteLine("2 - Buy Shares");               
+            Console.WriteLine("3 - Sell Shares");            
+            Console.WriteLine("4 - View My Portfolio");  
+
+            Console.Write("Enter your choice: ");
+            int choice = Convert.ToInt32(Console.ReadLine());
+            
+            switch (choice)
             {
-
                 case 1:
-                    DisplayStocks disp=new DisplayStocks();
-                    disp.DisplayCurrentPrices();
+                    MarketStocks.DisplayMarketStocks();
                     break;
-
                 case 2:
-                    AddStocks add=new AddStocks;
-                    add.AddStock();
+                    Portfolio.BuyShares();
                     break;
-
-                // case 3:
-                //     Update update = new Update();
-                //     update.Execute();
-                //     break;
-
-                // case 4:
-                //     Delete delete = new Delete();
-                //     delete.Execute();
-                //     break;
-
+                case 3:
+                    Portfolio.SellShares();
+                    break;
+                case 4:
+                    Portfolio.DisplayPortfolio();
+                    break;
                 default:
-                    Console.WriteLine("Program ended");
-                    return;
+                    Console.WriteLine("Exit the program...");
+                    return;  
             }
             Console.WriteLine("---------------------------");
         }

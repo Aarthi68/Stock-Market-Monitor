@@ -1,17 +1,15 @@
-using System;
-namespace Models
+namespace Model
 {
     public class Stock
     {
-        public string StockName;
-        public double PricePerShare;
-        public int SharesCount;
-
-        public Stock(string name, double price, int quantity)
+        public string CompanyName; 
+        public int SharesCount;      
+        public double AmountPaid;
+        public Stock(string companyName, int sharesCount, double amountPaid)
         {
-            StockName = name;
-            PricePerShare = price;
-            SharesCount = quantity;
+            CompanyName = companyName;
+            SharesCount = sharesCount;
+            AmountPaid = amountPaid;
         }
     }
 }
