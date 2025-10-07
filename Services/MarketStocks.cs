@@ -24,6 +24,9 @@ namespace Services
             { "Twitter", 60 },
             { "Zoom", 120 }
         };
+        /// <summary>
+        /// Function to display the Companies and their amount per share in the market
+        /// </summary>
         public static void DisplayMarketStocks()
         {
             Console.WriteLine("\n--- Stock Market ---");
